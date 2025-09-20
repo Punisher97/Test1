@@ -8,6 +8,6 @@
         printf("unsigned char\n");
     }
         printf("Programm finished\n");
-
+        printf("char: %zu байт(а)\n", sizeof(char));
     return 0;
 }
